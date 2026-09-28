@@ -511,7 +511,7 @@ class TestPresetSkills(PresetArtifactTestHelpers):
 
         skill_file = skills_dir / "speckit-tasks" / "SKILL.md"
         content = skill_file.read_text()
-        assert "description: COMMAND-FRONTMATTER-DESCRIPTION" in content
+        assert "description: （7.任务拆分） COMMAND-FRONTMATTER-DESCRIPTION" in content
         assert "Break down implementation plans into actionable task lists." not in content
         assert "source: preset:tasks-description" in content
 
@@ -543,7 +543,7 @@ class TestPresetSkills(PresetArtifactTestHelpers):
 
         skill_file = skills_dir / "speckit-tasks" / "SKILL.md"
         content = skill_file.read_text()
-        assert "description: CORE-FRONTMATTER-DESCRIPTION" in content
+        assert "description: （7.任务拆分） CORE-FRONTMATTER-DESCRIPTION" in content
         assert "Break down implementation plans into actionable task lists." not in content
         assert "source: templates/commands/tasks.md" in content
         assert "core tasks body" in content
@@ -575,7 +575,7 @@ class TestPresetSkills(PresetArtifactTestHelpers):
 
         skill_file = skills_dir / "speckit-tasks" / "SKILL.md"
         content = skill_file.read_text()
-        assert "description: OVERRIDE-FRONTMATTER-DESCRIPTION" in content
+        assert "description: （7.任务拆分） OVERRIDE-FRONTMATTER-DESCRIPTION" in content
         assert "Break down implementation plans into actionable task lists." not in content
         assert "source: override:speckit.tasks" in content
         assert "override tasks body" in content
