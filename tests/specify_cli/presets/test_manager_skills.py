@@ -202,8 +202,9 @@ class TestPresetSkills(PresetArtifactTestHelpers):
         assert parsed.get("argument-hint") == core_arg_hint, (
             f"argument-hint was not inherited from core; parsed={parsed}"
         )
-        # description must be exactly the preset's declared value, not concatenated
-        assert parsed["description"] == preset_description, (
+        # description must be exactly the preset's declared value (plus the
+        # fixed skill role annotation), not concatenated
+        assert parsed["description"] == f"（2.需求定义） {preset_description}", (
             f"description was corrupted; parsed={parsed}"
         )
 
